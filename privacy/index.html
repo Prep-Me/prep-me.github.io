@@ -43,6 +43,7 @@
 <li>You sign in with Apple (iPhone) or Google. We keep your email and name, plus what you add: kitchen items, chats, recipes and preferences.</li>
 <li>Before you first use the AI and scan features, the app asks you to agree to sending your requests and photos to our AI provider, <strong>Anthropic</strong> (Claude), in the United States (section 5). We never send it your name, email or account ID.</li>
 <li>Grocery and receipt photos are read by AI and then deleted. We keep the list of items, never the picture (section 6).</li>
+<li><strong>Usage statistics and crash reports</strong> (Google Firebase) are on by default in Egypt and the United States, and you can turn them off. <strong>In any other country, nothing is sent until you tap Accept</strong> (section 10).</li>
 <li>No ads. No advertising ID. No tracking across other companies’ apps or sites. We do not sell or share your data for advertising.</li>
 <li>You can export your data and delete your account in the app (section 10).</li>
 </ul>
@@ -74,9 +75,9 @@
 <tr><th scope="row">Recipe reports and feedback</th><td>If you report a recipe: the reason, an optional note (up to 300 characters) and a copy of the recipe as it was shown. If you send feedback from Profile: the type, an optional star rating, your message (up to 2,000 characters), the app version and your language. These are linked to your account and are not sent to the AI provider.</td><td>Fix bad recipes, answer you and improve the app.</td></tr>
 <tr><th scope="row">Device and app information</th><td>A device ID that the app creates (on iPhone a random ID that stays after the app is reinstalled; on Android an ID derived from the phone’s Android ID), sent with every request, including before you sign in. Also the platform (iOS or Android), app version and build, OS version, language setting and, if you allow notifications, a push-notification token and Firebase installation ID.</td><td>Keep the app working, give the free allowance once per phone (to prevent abuse), require updates when needed, and send the notifications you allow.</td></tr>
 <tr><th scope="row">Subscription status</th><td>Whether you are Free or Pro, which product, the store, and the start, end and renewal dates. This comes from Apple or Google Play through RevenueCat. We do not receive your card or payment details.</td><td>Unlock Pro and apply the right limits.</td></tr>
-<tr><th scope="row">In-app events</th><td>A short list of events tied to your account, such as paywall shown, onboarding step viewed, recipe opened and “cooked it”.</td><td>Understand which parts of the app work and which do not.</td></tr>
-<tr><th scope="row">Usage analytics</th><td>Which screens and features are used and how they turn out, with the device model, OS and app version, language, your plan (Free or Pro) and a random app-installation ID created by Google Analytics for Firebase, and on Android how the app was installed (the Play Store install referrer). These events do not include your name, email, account ID, kitchen items, recipe text, anything you type or photos.</td><td>See which parts of the app work, find problems and improve PrepMe.</td></tr>
-<tr><th scope="row">Crash reports</th><td>If the app crashes, Firebase Crashlytics receives a crash log with the device model, OS and app version, and an installation identifier. We do not add your name, email or account ID.</td><td>Find and fix crashes.</td></tr>
+<tr><th scope="row">In-app events</th><td>A short list of events tied to your account, such as paywall shown, onboarding step viewed, recipe opened and “cooked it”. Sent only when usage statistics are allowed (section 10).</td><td>Understand which parts of the app work and which do not.</td></tr>
+<tr><th scope="row">Usage analytics</th><td>Which screens and features are used and how they turn out, with the device model, OS and app version, language, your plan (Free or Pro) and a random app-installation ID created by Google Analytics for Firebase, and on Android how the app was installed (the Play Store install referrer). These events do not include your name, email, account ID, kitchen items, recipe text, anything you type or photos. Sent only when usage statistics are allowed (section 10).</td><td>See which parts of the app work, find problems and improve PrepMe.</td></tr>
+<tr><th scope="row">Crash reports</th><td>If the app crashes, Firebase Crashlytics receives a crash log with the device model, OS and app version, and an installation identifier. We do not add your name, email or account ID. Sent only when crash reports are allowed (section 10).</td><td>Find and fix crashes.</td></tr>
 <tr><th scope="row">App integrity</th><td>On Android, a Google Play Integrity check on recipe and scan requests (Google receives only a fingerprint of the request). On iPhone, a security library (Talsec freeRASP) checks whether the phone is jailbroken or the app has been tampered with, and reports such findings with technical device details.</td><td>Protect the service and other users from abuse and fraud.</td></tr>
 </tbody></table></div>
 
@@ -94,7 +95,7 @@
 
 <h2 id="labels">4. “May contain” allergens and calories</h2>
 <ul>
-<li><strong>“May contain” list:</strong> each recipe lists the common allergens we find in its own text (title, ingredients and steps), from the 14 allergens named in EU and UK food law, which include the 9 major allergens of US law (for example milk, eggs, peanuts, tree nuts, gluten / wheat, soy, fish, shellfish and sesame). Our servers find them with word lists, and the AI may add more. <strong>It is a guide only.</strong> It can miss an allergen, it does not know what is in the products you buy (brands and cross-contact differ), and an allergen that is not listed may still be present. Always check product labels.</li>
+<li><strong>“May contain” list:</strong> each recipe lists the common allergens we find in its own text (title, ingredients and steps), from the 14 allergens named in EU and UK food law, which include the 9 major allergens of US law. The 14 are milk, eggs, fish, crustaceans, molluscs, peanuts, tree nuts, sesame, soy, gluten / wheat, celery, mustard, lupin and sulphites. Our servers find them with word lists, and the AI may add more. <strong>It is a guide only.</strong> It can miss an allergen, it does not know what is in the products you buy (brands and cross-contact differ), and an allergen that is not listed may still be present. Always check product labels.</li>
 <li><strong>Calories:</strong> calories per serving are estimated from the recipe’s ingredient amounts and a nutrient table based on USDA FoodData Central data. Where an ingredient is not in the table, the AI’s estimate is used and the figure is marked as rough. They are estimates, not measurements. You can hide them in Profile; that choice stays on your phone.</li>
 <li>Both are calculated from the recipe, not from anything about you, and are stored with the recipe in your account. See the <a href="../terms/#ai">Terms</a>.</li>
 </ul>
@@ -143,7 +144,7 @@
 </ul>
 
 <h2 id="no-sale">8. No ads, no sale, no sharing for advertising</h2>
-<p>PrepMe shows no ads, does not use an advertising identifier, and contains no advertising or cross-app tracking. We do not sell your personal data, and we do not share it for targeted (cross-context behavioural) advertising. We may disclose data if the law requires it, or to protect our rights and users’ safety.</p>
+<p>PrepMe shows no ads, does not use an advertising identifier, and contains no advertising or cross-app tracking. We tell Google that usage statistics may never be used for advertising or ad personalisation. We do not sell your personal data, and we do not share it for targeted (cross-context behavioural) advertising. We may disclose data if the law requires it, or to protect our rights and users’ safety.</p>
 
 <h2 id="retention">9. How long we keep data</h2>
 <ul>
@@ -153,7 +154,7 @@
 <li><strong>AI requests at Anthropic:</strong> under Anthropic’s commercial terms (section 5).</li>
 <li><strong>AI call logs:</strong> technical details only. The link to your account is removed after 35 days, and the logs are deleted after 12 months.</li>
 <li><strong>Monitoring traces:</strong> redacted technical details on our own server, kept only as long as needed for monitoring.</li>
-<li><strong>Usage analytics and crash reports:</strong> kept by Google for a limited period under our Firebase settings. They are not linked to your PrepMe account, so deleting the account does not remove them.</li>
+<li><strong>Usage analytics and crash reports:</strong> kept by Google for a limited period under our Firebase settings. They are not linked to your PrepMe account, so deleting the account does not remove them. If you decline, crash reports still waiting on your phone are deleted unsent.</li>
 <li><strong>Install ID and free-use counters:</strong> after you delete your account, a random ID for the app installation is kept with its free-use counts (3 months) and welcome-period record (12 months), without any link to you, so that a new account on the same phone does not get a new free allowance.</li>
 <li><strong>Recipe video results:</strong> stored per dish and language, not per user, for up to 30 days.</li>
 <li><strong>Billing records:</strong> kept by Apple, Google Play and RevenueCat under their policies and the law.</li>
@@ -168,10 +169,27 @@
 <p><strong>Deleting your account does not cancel your subscription.</strong> Cancel it with Apple or Google Play (<a href="../support/#cancel">how</a>). It also does not remove data that Apple, Google, RevenueCat or Anthropic hold under their own policies; you can ask us to request deletion of your RevenueCat record.</p>
 <h3>Export your data</h3>
 <p>In the app, open <strong>Profile → Privacy &amp; receipt photos</strong> and choose the export option to save the data we hold about you as a file (JSON). Scan photos are not included because they are not kept. Ask us at <a href="mailto:privacy@prepme-app.com">privacy@prepme-app.com</a> for anything not in the file.</p>
+<h3 id="analytics">Usage statistics and crash reports</h3>
+<p>Usage statistics (section 2: usage analytics and in-app events) and crash reports help us see which parts of PrepMe work and fix crashes. Whether they are sent depends on your country and your choice:</p>
+<ul>
+<li><strong>Egypt and the United States:</strong> on by default. You can turn them off.</li>
+<li><strong>Any other country, or when we cannot tell your country:</strong> off. After you sign in, the app asks you to <strong>Accept</strong> or <strong>Decline</strong> before you continue. Until you choose, nothing is sent: events wait on your phone. If you accept, they are sent. If you decline, they are dropped, and crash reports still on the phone are deleted unsent.</li>
+<li><strong>Everywhere:</strong> you can change your choice at any time in <strong>Profile → Privacy &amp; receipt photos → Share usage statistics and crash reports</strong>. Turning it off stops collection from then on; it does not affect what was sent before.</li>
+</ul>
+<p>We use the country saved with your account. If your account has none yet, we use the country of your phone’s SIM card or network. Your choice is kept on this phone only. Signing out clears it, so you may be asked again the next time you sign in.</p>
+
+<h3 id="cookies">Cookies and similar technologies</h3>
+<p><strong>This website</strong> sets no cookies, uses no analytics and loads nothing from other companies. Like any web host, GitHub Pages, which serves it, receives your IP address to deliver the pages.</p>
+<p><strong>The app</strong> uses no cookies, but it stores some data and identifiers on your phone:</p>
+<ul>
+<li><strong>Needed for the app to work:</strong> your sign-in session, your settings and choices, a copy of your data for offline use, a random device ID for the free allowance and abuse prevention (section 2), app integrity checks (section 7), and the installation ID that Firebase uses to deliver app switches and the notifications you allow.</li>
+<li><strong>Only with your choice above:</strong> the Google Analytics for Firebase app-instance ID and the Crashlytics data stored before a crash report is sent. Google’s consent settings in the app start as “denied” for analytics storage, and are granted only when usage statistics are allowed. Advertising storage, advertising user data and ad personalisation are always denied.</li>
+</ul>
+
 <h3>Notifications, microphone and photos</h3>
 <p>You can turn notifications, news and offers, and expiry reminders off in the app or in your phone’s settings, and remove microphone or camera permission in your phone’s settings at any time.</p>
 <h3>Signing out</h3>
-<p>Signing out removes the copy of your data that the app keeps on that phone. Your account data comes back when you sign in again.</p>
+<p>Signing out removes the copy of your data that the app keeps on that phone, including your usage-statistics choice. Your account data comes back when you sign in again.</p>
 
 <h2 id="bases">11. Legal bases (EU and UK)</h2>
 <p>If you are in the European Economic Area or the United Kingdom, we use your data only where the GDPR or the UK GDPR allows it:</p>
@@ -179,8 +197,8 @@
 <thead><tr><th>Legal basis</th><th>What we use your data for</th></tr></thead>
 <tbody>
 <tr><th scope="row">Contract</th><td>Your account and sign-in, your kitchen, chats and recipes, the “may contain” list and calorie estimates, syncing, Free and Pro limits, your subscription, support, and the export and deletion tools.</td></tr>
-<tr><th scope="row">Consent</th><td>Sending your requests and photos to our AI provider in the United States (sections 5 and 6), push notifications and the microphone. You can withdraw consent at any time; this does not affect what was done before.</td></tr>
-<tr><th scope="row">Legitimate interests</th><td>Keeping the service secure and working: preventing abuse (for example the free allowance once per phone, and app integrity checks), crash reports, server and AI call logs, monitoring traces, backups, and the in-app events, usage analytics and feedback we use to improve PrepMe. You can object (section 12).</td></tr>
+<tr><th scope="row">Consent</th><td>Sending your requests and photos to our AI provider in the United States (sections 5 and 6); <strong>usage statistics, in-app events and crash reports</strong>, which in the EEA and the UK are sent only after you tap Accept (section 10); push notifications; and the microphone. You can withdraw consent at any time; this does not affect what was done before.</td></tr>
+<tr><th scope="row">Legitimate interests</th><td>Keeping the service secure and working: preventing abuse (for example the free allowance once per phone, and app integrity checks), server and AI call logs, monitoring traces, backups, and the feedback you send us. Outside the EEA and the UK, also the usage statistics and crash reports described in section 10. You can object (section 12).</td></tr>
 <tr><th scope="row">Legal obligation</th><td>Keeping records, answering lawful requests from authorities, handling rights requests and reporting data breaches.</td></tr>
 </tbody></table></div>
 
