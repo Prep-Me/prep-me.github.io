@@ -11,6 +11,7 @@
 <meta name="description" content="What PrepMe collects, who processes it, how long it is kept, and how to delete or export your data.">
 <link rel="canonical" href="https://prepme-app.com/privacy/">
 <link rel="alternate" hreflang="en" href="https://prepme-app.com/privacy/">
+<link rel="alternate" hreflang="fr-CA" href="https://prepme-app.com/fr/privacy/">
 <link rel="alternate" hreflang="ar" href="https://prepme-app.com/ar/privacy/">
 <link rel="icon" href="../assets/favicon.svg?v=3" type="image/svg+xml">
 <link rel="stylesheet" href="../style.css">
@@ -26,184 +27,252 @@
 <a href="../terms/">Terms of Use</a>
 <a href="../support/">Support</a>
 </nav>
+<a class="lang" href="../fr/privacy/" hreflang="fr-CA" lang="fr-CA" title="Lire cette page en français (Canada)">Français (Canada)</a>
 <a class="lang" href="../ar/privacy/" hreflang="ar" lang="ar" title="Read this page in Arabic">العربية</a>
 </div>
 </header>
 <main id="main" class="wrap">
 <h1>Privacy Policy</h1>
-<p class="meta">Effective date: 18 November 2026</p>
+<p class="meta">Effective date: 7 December 2026</p>
+<div class="note" lang="fr-CA">
+<p>Au Canada : la version française de cette politique vous est présentée en premier. <a href="../fr/privacy/" hreflang="fr-CA">Lire la politique de confidentialité en français</a>.</p>
+</div>
 
-<p class="lead">This policy explains what the PrepMe apps for iPhone and Android (“PrepMe”, “the app”) collect, why, who else handles it, how long we keep it, and what control you have. PrepMe (“we”, “us”) is published by two individuals, who are responsible for your data (section 8). Contact: <a href="mailto:prepme.business@gmail.com">prepme.business@gmail.com</a>.</p>
+<p class="lead">This policy explains what the PrepMe apps for iPhone and Android (“PrepMe”, “the app”) collect, why, who else handles it, how long we keep it, and the rights you have in the United States, the European Union, the United Kingdom and elsewhere. PrepMe (“we”, “us”) is published by two individuals, who are responsible for your data (section 1). Privacy questions: <a href="mailto:privacy@prepme-app.com">privacy@prepme-app.com</a>.</p>
 
 <div class="note">
 <h2>The short version</h2>
 <ul>
-<li>You sign in with Apple or Google. We keep your email and name, plus what you add: kitchen items, recipes, follow-up requests and preferences. Your allergies and household members stay on your phone (see below).</li>
-<li>Before you first use the AI and scan features, the app’s AI consent screen asks you to agree to how your data is sent to our AI provider, Anthropic (section 4). We keep a record of your agreement.</li>
-<li>Receipt and grocery photos are uploaded, read by AI and then deleted, failed scans included. We never keep them.</li>
-<li>Your recipe requests go through our own AI server to one AI provider: <strong>Anthropic</strong> (Claude), on its paid commercial service (section 4). Under its commercial terms, Anthropic does not train on this data and deletes it within 30 days, except where it must keep it longer to enforce its usage policies.</li>
-<li>Recipe videos are found on YouTube through YouTube API Services. Only search words made from the dish name are sent, never your account details (section 4).</li>
-<li>No ads. No tracking across other companies’ apps or sites. We do not sell your data.</li>
-<li>You can delete your account and export your data inside the app.</li>
+<li><strong>PrepMe does not collect allergy data.</strong> The app does not ask for your allergies or anyone else’s, and we do not store or send them.</li>
+<li>Every recipe shows a <strong>“may contain” allergen list</strong> and an <strong>estimate of calories per serving</strong>. Both are worked out from the recipe, not from anything about you. They are a guide only: always check product labels (section 3).</li>
+<li>You sign in with Apple (iPhone) or Google. We keep your email and name, plus what you add: kitchen items, chats, recipes and preferences.</li>
+<li>Before you first use the AI and scan features, the app asks you to agree to sending your requests and photos to our AI provider, <strong>Anthropic</strong> (Claude), in the United States (section 4). We never send it your name, email or account ID.</li>
+<li>Grocery and receipt photos are read by AI and then deleted. We keep the list of items, never the picture (section 5).</li>
+<li><strong>Usage statistics and crash reports</strong> (Google Firebase) are on by default in the United States, and you can turn them off. <strong>In any other country, including Canada, nothing is sent until you tap Accept</strong> (section 9).</li>
+<li>No ads. No advertising ID. No tracking across other companies’ apps or sites. We do not sell or share your data for advertising.</li>
+<li>You can export your data and delete your account in the app (section 9).</li>
 </ul>
 </div>
 
-<h2 id="collect">1. What we collect</h2>
+<h2 id="controller">1. Who is responsible for your data</h2>
+<p>PrepMe is published by two individuals working together under the name PrepMe; it is not a company. They decide together how and why your data is used and are jointly responsible for it (in EU and UK data-protection terms, “joint controllers”). You can use your rights with either of them through one address: <a href="mailto:privacy@prepme-app.com">privacy@prepme-app.com</a>.</p>
+<ul>
+<li>Privacy and data requests: <a href="mailto:privacy@prepme-app.com">privacy@prepme-app.com</a></li>
+<li>Help with the app: <a href="mailto:support@prepme-app.com">support@prepme-app.com</a></li>
+<li>Security problems: <a href="mailto:security@prepme-app.com">security@prepme-app.com</a></li>
+</ul>
+<h3 id="eu-uk-contact">Contact for the EU and the UK</h3>
+<p>We have no office in the EU or the UK. If you are in the EU or the UK, contact us directly at <a href="mailto:privacy@prepme-app.com">privacy@prepme-app.com</a> about anything to do with how your data is handled and to use your rights (<a href="#rights">section 11</a>).</p>
+
+<h2 id="collect">2. What we collect</h2>
 <div class="table-wrap"><table>
 <thead><tr><th>Data</th><th>Details</th><th>Why</th></tr></thead>
 <tbody>
-<tr><th scope="row">Account</th><td>Sign in with Apple or Google gives us your email address (Apple may give a private relay address) and your name if you share it, plus an internal account ID. We never see your Apple or Google password.</td><td>Create and secure your account.</td></tr>
-<tr><th scope="row">Preferences</th><td>Display name, language, appearance, favourite cuisines, household size, and your choice to use history for suggestions.</td><td>Personalise the app and recipes.</td></tr>
-<tr><th scope="row">Country</th><td>A two-letter country code (for example EG) that the app reads from your SIM card or, if there is none, your mobile network. We never use GPS or ask for location permission, and phones without a SIM or mobile network send no country. It is stored on your profile.</td><td>Pick the Arabic dialect of recipe replies and your home cuisine. You can choose a different reply dialect in the app’s settings.</td></tr>
-<tr><th scope="row">Profile photo (optional)</th><td>The photo you choose for your profile, if you add one, and the time you last changed it. It is kept in private storage that only your account can reach, is shown only to you, and is never sent to the AI provider.</td><td>Show your photo in Profile on any of your devices.</td></tr>
-<tr><th scope="row">Allergies</th><td>The allergies you enter. Allergies are health information. They are kept only on your phone, encrypted, and are never stored on our servers. Each recipe request carries them so that suggestions avoid them; our server and our AI provider use them for that request only and do not keep them. A new phone does not get them: the app asks for them before the first recipe.</td><td>Make recipes avoid what you cannot eat.</td></tr>
-<tr><th scope="row">Household members</th><td>The members you add in Profile: the name you give each one (up to 40 characters) and their allergies. They are kept only on your phone, like your allergies. Member names are never sent anywhere; only their allergies travel with each recipe request, as food names.</td><td>Make recipes safe for everyone you cook for.</td></tr>
-<tr><th scope="row">AI consent</th><td>The date of your agreement, given on the in-app AI consent screen, to send kitchen items, allergies, meal requests and photos to our AI provider. The record is stored with your account.</td><td>Show that you agreed, and ask again when this use changes.</td></tr>
-<tr><th scope="row">Kitchen items, follow-ups and recipes</th><td>Kitchen items (name, quantity, unit, category, price, estimated expiry), the follow-up choices you tap on a recipe (for example “something quicker” or “different dishes”), the recipes returned, what you cooked, and your monthly usage counts.</td><td>Provide the app, sync between devices, enforce Free and Pro limits.</td></tr>
-<tr><th scope="row">Receipt and grocery photos</th><td>Photos you choose to scan, and the items read from them.</td><td>Fill your kitchen. See section 3.</td></tr>
-<tr><th scope="row">Device and app information</th><td>A device ID, platform (iOS or Android), app version, OS version and language setting, and, if you allow notifications, a push-notification token. You can turn news and offers off in Profile → Notifications.</td><td>Keep the app working, support, require updates when needed, give the free allowance once per phone (to prevent abuse), and send the notifications you allow.</td></tr>
-<tr><th scope="row">Subscription status</th><td>Whether you are Free or Pro, which product, and the start, end and renewal dates. This comes from Apple (iPhone) or Google Play (Android) through RevenueCat. We do not receive your card or payment details.</td><td>Unlock Pro and apply the right limits.</td></tr>
-<tr><th scope="row">Usage events</th><td>A short list of in-app events tied to your account, such as paywall shown or dismissed, onboarding step viewed, recipe opened and “cooked it” opened.</td><td>Understand which parts of the app work and which do not.</td></tr>
-<tr><th scope="row">Usage analytics</th><td>Which screens and features are used and how they turn out, for example app opened, screen viewed, scan finished, recipe request result, paywall shown and purchase result, with the device model, OS and app version, language, your plan (Free or Pro) and a random app-installation ID that Google Analytics for Firebase creates. These events never include your name, email, allergies, household members, kitchen items, recipe text, anything you type, photos or error messages, and they are not linked to your account ID.</td><td>See which parts of the app work, find problems, and improve PrepMe.</td></tr>
-<tr><th scope="row">What you ask for in Cook</th><td>The messages you type in Cook (up to 500 characters each), or say with the microphone (section 2), and the options you pick, such as meal type, cuisine, servings, time and diet. They are stored with the chat in your account so that the chat and History can show them. Please do not write passwords or other private details in them.</td><td>Answer your request with recipes, and show your chats.</td></tr>
-<tr><th scope="row">Feedback you send</th><td>If you use Profile → Send feedback: the type you pick (suggestion, issue or praise), an optional star rating, the message you write, the app version and your language, linked to your account. Please do not write passwords or other private details in it. It is not sent to the AI provider.</td><td>Read your suggestions and problems and improve the app.</td></tr>
-<tr><th scope="row">Crash reports</th><td>If the app crashes, Firebase Crashlytics receives a crash log with the device model, OS and app version, and an installation identifier. We do not add your name or email to crash reports.</td><td>Find and fix crashes.</td></tr>
+<tr><th scope="row">Account</th><td>Sign in with Apple (iPhone) or Google gives us your email address (Apple may give a private relay address), your name and profile picture if your Apple or Google account shares them, and an internal account ID. Our sign-in provider also records the IP address and time of each sign-in. We never see your Apple or Google password.</td><td>Create and secure your account.</td></tr>
+<tr><th scope="row">Age confirmation</th><td>The time you confirmed that you are 18 or older. We do not ask for your date of birth or check ID.</td><td>PrepMe is for adults only (section 14).</td></tr>
+<tr><th scope="row">Preferences</th><td>Display name, language, reply dialect, appearance, favourite cuisines, how many people you cook for (a number range, never names), the goals you pick in setup (for example “waste less” or “eat healthier”), your notification choices and your cooking streak.</td><td>Personalise the app and recipes.</td></tr>
+<tr><th scope="row">Country</th><td>A two-letter country code (for example US or DE). On iPhone it comes from your phone’s region setting; on Android from your SIM card or, if there is none, your mobile network. We never use GPS or ask for location permission. It is stored on your profile.</td><td>Choose the currency the app shows prices in (US dollars for US accounts, and no prices elsewhere), your default units, and US wording and food-safety temperatures for US accounts. The units you pick (US or metric) stay on your phone and are not sent to us.</td></tr>
+<tr><th scope="row">Profile photo (optional, iPhone)</th><td>The photo you choose for your profile, if you add one. It is kept only on that phone. It is not uploaded to our servers and is never sent to the AI provider.</td><td>Show your photo in Profile.</td></tr>
+<tr><th scope="row">AI consent</th><td>The date and version of your agreement, given on the in-app AI consent screen.</td><td>Show that you agreed, and ask again when this use changes.</td></tr>
+<tr><th scope="row">Kitchen items</th><td>Name, quantity, unit, category, brand, price and estimated expiry of the items you add or scan.</td><td>Keep your kitchen, suggest recipes from it, remind you before items expire (if you allow it).</td></tr>
+<tr><th scope="row">What you ask for in Cook</th><td>The messages you type in Cook (up to 500 characters each) or say with the microphone (section 4), the options you pick (such as meal type, cuisine, servings, time and diet) and the follow-up choices you tap. They are stored with the chat in your account so that the chat and History can show them. Please do not write health details, passwords or other private information in them.</td><td>Answer your request with recipes, and show your chats.</td></tr>
+<tr><th scope="row">Recipes and cooking</th><td>The recipes written for you, with their “may contain” list and calorie estimate, what you cooked and when, and your monthly usage counts.</td><td>Provide the app, sync between devices, enforce Free and Pro limits.</td></tr>
+<tr><th scope="row">Household dislikes</th><td>Ingredients you said your household avoids (“Foods we avoid”), if you added any. They are stored as food names with your account on our servers and are treated as tastes, not as allergies or health information. This setting is currently switched off in the app, so nothing new is collected; ingredients added earlier stay with your account until you delete the account.</td><td>Leave those ingredients out of recipe ideas, when the setting is switched on.</td></tr>
+<tr><th scope="row">Grocery and receipt scans</th><td>Photos you choose to scan (deleted after reading, section 5) and the items read from them, which can include the printed line of a receipt.</td><td>Fill your kitchen.</td></tr>
+<tr><th scope="row">Recipe reports and feedback</th><td>If you report a recipe: the reason, an optional note (up to 300 characters) and a copy of the recipe as it was shown. If you send feedback from Profile: the type, an optional star rating, your message (up to 2,000 characters), the app version and your language. These are linked to your account and are not sent to the AI provider.</td><td>Fix bad recipes, answer you and improve the app.</td></tr>
+<tr><th scope="row">Device and app information</th><td>A device ID that the app creates (on iPhone a random ID that stays after the app is reinstalled; on Android an ID derived from the phone’s Android ID), sent with every request, including before you sign in. Also the platform (iOS or Android), app version and build, OS version, language setting and, if you allow notifications, a push-notification token and Firebase installation ID.</td><td>Keep the app working, give the free allowance once per phone (to prevent abuse), require updates when needed, and send the notifications you allow.</td></tr>
+<tr><th scope="row">Subscription status</th><td>Whether you are Free or Pro, which product, the store, and the start, end and renewal dates. This comes from Apple or Google Play through RevenueCat. We do not receive your card or payment details.</td><td>Unlock Pro and apply the right limits.</td></tr>
+<tr><th scope="row">In-app events</th><td>A short list of events tied to your account, such as paywall shown, onboarding step viewed, recipe opened and “cooked it”. Sent only when usage statistics are allowed (section 9).</td><td>Understand which parts of the app work and which do not.</td></tr>
+<tr><th scope="row">Usage analytics</th><td>Which screens and features are used and how they turn out, with the device model, OS and app version, language, your plan (Free or Pro) and a random app-installation ID created by Google Analytics for Firebase, and on Android how the app was installed (the Play Store install referrer). These events do not include your name, email, account ID, kitchen items, recipe text, anything you type or photos. Sent only when usage statistics are allowed (section 9).</td><td>See which parts of the app work, find problems and improve PrepMe.</td></tr>
+<tr><th scope="row">Crash reports</th><td>If the app crashes, Firebase Crashlytics receives a crash log with the device model, OS and app version, and an installation identifier. We do not add your name, email or account ID. Sent only when crash reports are allowed (section 9).</td><td>Find and fix crashes.</td></tr>
+<tr><th scope="row">App integrity</th><td>On Android, a Google Play Integrity check on recipe and scan requests (Google receives only a fingerprint of the request). On iPhone and Android, a security library (Talsec freeRASP) checks whether the phone is jailbroken or rooted, or the app has been tampered with, and reports such findings with technical device details. Talsec also receives the IP address of each request and, from it, works out an approximate location (country, region, city) and the network operator, together with the security state of the app and the device and anonymous app-installation and device IDs. There is no setting in the app to turn this off.</td><td>Protect the service and other users from abuse and fraud.</td></tr>
 </tbody></table></div>
-<p>We do not collect your contacts, your precise location, your advertising identifier, voice recordings or photos you do not choose to scan. The only location-related data is the country code above, read from your SIM or mobile network, never from GPS.</p>
 
-<h2 id="ai">2. AI recipes and follow-ups</h2>
+<h3 id="not-collected">What we do not collect</h3>
+<ul>
+<li><strong>Allergies and intolerances.</strong> The app does not ask for them, for you or for anyone you cook for, and has no place to store them. Earlier versions of the app could keep an allergy list, and the names and allergies of household members. They were stored on the phone (on iPhone in the Keychain and the app’s settings; on Android in the app’s encrypted settings) and, for some accounts, on our servers. The current version deletes any copy on the phone the first time it opens (on Android, the first time it loads your profile) and when you sign out; signing out of or deleting your account in an older version also removes it from that phone. The copies on our servers have been deleted. Encrypted backups made before then expire on the schedule in section 8.</li>
+<li>Names or details of the people you cook for. Only the number range is kept.</li>
+<li>Medical records, diagnoses, prescriptions, biometric data, or data from health apps or wearables.</li>
+<li>Your precise location, your contacts, your advertising identifier, or voice recordings.</li>
+</ul>
+<p>If you type something about your health into Cook, a feedback message or a report note, it is stored as part of that text. Please don’t; the app works without it.</p>
+
+<h2 id="labels">3. “May contain” allergens and calories</h2>
+<ul>
+<li><strong>“May contain” list:</strong> each recipe lists the common allergens we find in its own text (title, ingredients and steps), from the 14 allergens named in EU and UK food law, which include the 9 major allergens of US law. The 14 are milk, eggs, fish, crustaceans, molluscs, peanuts, tree nuts, sesame, soy, gluten / wheat, celery, mustard, lupin and sulphites. Our servers find them with word lists, and the AI may add more. <strong>It is a guide only.</strong> It can miss an allergen, it does not know what is in the products you buy (brands and cross-contact differ), and an allergen that is not listed may still be present. Always check product labels.</li>
+<li><strong>Calories:</strong> calories per serving are estimated from the recipe’s ingredient amounts and a nutrient table based on USDA FoodData Central data. Where an ingredient is not in the table, the AI’s estimate is used and the figure is marked as rough. They are estimates, not measurements. You can hide them in Profile; that choice stays on your phone.</li>
+<li>Both are calculated from the recipe, not from anything about you, and are stored with the recipe in your account. See the <a href="../terms/#ai">Terms</a>.</li>
+</ul>
+
+<h2 id="ai">4. AI recipes, follow-ups and voice</h2>
 <p>The app asks for your agreement on its AI consent screen before your first AI or scan request, and asks again when this use changes. It sends nothing to the AI provider until you agree. You can withdraw your agreement by deleting your account or by writing to us; without it the AI and scan features cannot be used.</p>
-<p>To write recipes and handle follow-ups, our Supabase server sends a request to <strong>our own AI server</strong> (section 4), which calls one AI provider: <strong>Anthropic</strong> (Claude), on its paid commercial service. <strong>Claude Haiku</strong> reads every request first. If it finds nothing usable in a scan photo, a larger Claude model (<strong>Claude Sonnet</strong>) may read that photo again. Both are run by Anthropic in the United States.</p>
-<p>The request can contain what you type or say in Cook (for example “something light with chicken”), your kitchen item names (with quantity and unit), the follow-up choices you tap (for example “something quicker” or “different dishes”), your preferences, and your allergies and those of the household members you added (as food names, never their names). Receipt and grocery photos are sent too (section 3). We do not send your name, email or account ID to Anthropic, and our AI server keeps no user accounts and no database.</p>
-<p><strong>Voice:</strong> if you use the microphone in Cook, the app asks for microphone permission the first time. Your phone’s own speech recognition service (for example Google’s on Android) turns your speech into text, under that provider’s terms. It does this on the phone when it can; when it can’t (for example for Arabic on many phones), it sends the audio to that provider’s servers, such as Google’s, to be turned into text. PrepMe never receives, sends or stores the audio: only the resulting text, which you can see before it is sent, is handled like typed text.</p>
-<p>Before a request reaches the AI, our servers check the text you send. A request that is not about food, or that asks for food that conflicts with your allergies or the halal rules, is answered by the app without writing recipes.</p>
-<p>While AI features are being switched on, some or all of them may at times answer with built-in sample content and send nothing to Anthropic.</p>
-<p>Under its commercial terms, Anthropic does not train on this data and deletes it within 30 days, except where it must keep it longer to enforce its usage policies. AI output can be inaccurate; see the <a href="../terms/#ai">Terms</a>.</p>
-<p>We store the result in your account. Separately, we log technical details of each AI call (which feature, model, token counts, time taken, estimated cost and whether it succeeded) for cost control and debugging, and our AI server sends monitoring traces to our own self-hosted Langfuse with the content of prompts, kitchen items, requests and recipes replaced by “[redacted]”. These logs and traces do not contain your prompts or the AI’s answers.</p>
+<p>Our only AI provider is <strong>Anthropic</strong> (Claude Haiku, and Claude Sonnet for some photos), on its paid commercial service, in the United States. Requests normally go from our Supabase server to <strong>our own AI server</strong> in Germany, which removes what the model should not see, passes the request to Anthropic and checks the answer against our safety rules. If our AI server is unavailable, and for some recipe-detail requests, our Supabase server sends the same request to Anthropic directly.</p>
+<p><strong>What is sent:</strong> what you type or say in Cook, your kitchen item names with quantity and unit, the options and follow-up choices you pick, the titles of recipes already suggested in that chat, your country’s market (for example US units) and, for scans, the photo. Before it is sent, our servers remove things that look like email addresses, phone numbers, links, card or ID numbers, street addresses and names you introduce (“my name is …”). <strong>We do not send your name, email, account ID or device ID</strong>, and our AI server keeps no user accounts and no database.</p>
+<p>When you open a recipe’s full details, the app sends the words you typed for that recipe card again (up to 500 characters, scrubbed the same way), so that the full recipe follows your request, for example “no onions”. They are used for that call only and are not stored again; the copy kept with your chat is the one described in section 2.</p>
+<p>Under its commercial terms, Anthropic does not train its models on this data and deletes it after a limited period (currently within 30 days), except where it must keep it longer for legal reasons or to enforce its usage policies. AI output can be inaccurate; see the <a href="../terms/#ai">Terms</a>.</p>
+<p>Before a request reaches the AI, our servers check it. A request that is not about food, or that asks for something PrepMe does not make, is answered by the app without writing recipes.</p>
+<p><strong>Voice:</strong> if you use the microphone in Cook, the app asks for microphone permission the first time. Your phone’s own speech-recognition service (Apple’s on iPhone, usually Google’s on Android) turns your speech into text, on the phone when it can and otherwise on that provider’s servers, under that provider’s terms. PrepMe never receives or stores the audio; only the text, which you see before it is sent, is handled like typed text.</p>
+<p><strong>Monitoring:</strong> we log technical details of each AI call (feature, model, token counts, time taken, estimated cost and whether it succeeded) for cost control and debugging. Our AI server sends monitoring traces to our own Langfuse on the same server; in the live service the content of prompts and answers is replaced by “[redacted]”, so traces hold only steps, models, timings, token counts and error types.</p>
 
-<h2 id="photos">3. Receipt and grocery photos</h2>
+<h2 id="photos">5. Grocery and receipt photos</h2>
 <ol>
 <li>The app shrinks your photo and uploads it to a private storage area that only your account and our server can reach.</li>
-<li>Our server sends the photo, directly or through our AI server, to <strong>Anthropic</strong>. Claude Haiku reads it first; if it finds nothing usable, Claude Sonnet may read it again (section 2). There is no separate text-reading step. If Anthropic is not available, the scan does not complete and you can add the items by hand.</li>
-<li>The items it returns are shown to you to review before they are added to your kitchen.</li>
-<li><strong>The photo is deleted from our storage right after it is read, failed scans included.</strong> We keep the list of items, never the picture.</li>
+<li>Our server sends it to Anthropic (section 4), which reads the items.</li>
+<li>The items are shown to you to review before they are added to your kitchen.</li>
+<li><strong>The photo is deleted from our storage as soon as the scan finishes.</strong> Any photo left behind (for example if you leave a scan halfway) is deleted automatically within about an hour.</li>
 </ol>
-<p>If you leave a scan halfway, any leftover upload is deleted automatically within 1 hour. Anthropic handles the photo under its commercial terms (section 2). Receipts can show names or partial card numbers, so please crop them out before scanning; do not scan anything else that is sensitive.</p>
+<p>Receipts can show names or partial card numbers, so please crop them out before scanning, and do not scan anything else that is sensitive.</p>
 
-<h2 id="processors">4. Who processes data for us</h2>
+<h2 id="processors">6. Who processes data for us</h2>
 <div class="table-wrap"><table>
 <thead><tr><th>Service</th><th>What for</th><th>Where</th></tr></thead>
 <tbody>
-<tr><th scope="row">Supabase</th><td>Database, sign-in sessions, file storage and our server functions.</td><td>European Union (Ireland)</td></tr>
-<tr><th scope="row">PrepMe AI server (ours), with Langfuse</th><td>Our own server, hosted by Hostinger, that receives each AI request from Supabase over a signed connection, removes anything the model should not see, passes it to Anthropic and checks the answer against our safety rules. It has no accounts and no database. Our self-hosted Langfuse monitoring runs on the same server; its traces are redacted (steps, models, timings, token counts and errors, without the content).</td><td>Hostinger, Germany (EU)</td></tr>
-<tr><th scope="row">Anthropic (Claude Haiku and Claude Sonnet)</th><td>Our only AI provider, on its paid commercial service: writing recipes, handling follow-ups, and reading receipt and grocery photos. Under its commercial terms, Anthropic does not train on this data and deletes it within 30 days, except where it must keep it longer to enforce its usage policies.</td><td>United States</td></tr>
-<tr><th scope="row">Apple</th><td>Sign in with Apple, App Store purchases and subscriptions.</td><td>Worldwide</td></tr>
-<tr><th scope="row">Google Play</th><td>Purchases and subscriptions made in the Android app.</td><td>Worldwide</td></tr>
-<tr><th scope="row">RevenueCat</th><td>Subscription management and status for both Apple and Google Play purchases. It receives your account ID and purchase information.</td><td>United States</td></tr>
-<tr><th scope="row">Google Sign-In</th><td>Sign in with a Google account (iPhone and Android).</td><td>Worldwide</td></tr>
-<tr><th scope="row">Google Analytics for Firebase (Google)</th><td>Usage analytics (section 1).</td><td>Google’s infrastructure; may include the United States</td></tr>
-<tr><th scope="row">Firebase Crashlytics (Google)</th><td>Crash reports.</td><td>Google’s infrastructure; may include the United States</td></tr>
-<tr><th scope="row">Firebase Cloud Messaging (Google)</th><td>Push notifications, only if you allow them. It receives a token for your phone and delivers the messages we send. You can turn news and offers off in Profile → Notifications.</td><td>Google’s infrastructure; may include the United States</td></tr>
-<tr><th scope="row">Firebase Remote Config (Google)</th><td>App switches we can change without an app update, for example pausing a feature. The app downloads them; Google receives an app-installation ID and basic device and app details (platform, app version, language, country) with that request.</td><td>Google’s infrastructure; may include the United States</td></tr>
-<tr><th scope="row">YouTube API Services (Google)</th><td>Finding cooking videos for a recipe by the dish name (see “Recipe videos” below). It receives only the search words, the language and a region, never your account details.</td><td>Google’s infrastructure; may include the United States</td></tr>
-<tr><th scope="row">GitHub (Microsoft)</th><td>Stores our encrypted daily database backups (section 6). They are encrypted before upload and only we hold the key, so GitHub cannot read them.</td><td>United States</td></tr>
+<tr><th scope="row">Supabase</th><td>Our database, sign-in, file storage and server functions. It holds your account data.</td><td>European Union (Ireland)</td></tr>
+<tr><th scope="row">Hostinger (our own server)</th><td>Hosts our AI server, which passes AI requests to Anthropic without accounts or a database, and our self-hosted Langfuse monitoring, whose traces are redacted (section 4).</td><td>Germany (EU)</td></tr>
+<tr><th scope="row">Anthropic</th><td>Our only AI provider: writing recipes, answering follow-ups and reading scan photos (section 4).</td><td>United States</td></tr>
+<tr><th scope="row">Google Firebase</th><td>Google Analytics for Firebase (usage analytics), Crashlytics (crash reports), Cloud Messaging (push notifications you allow, including expiry reminders that name the kitchen item) and Remote Config (app switches; Google receives an installation ID and basic device and app details when the app downloads them).</td><td>Google’s infrastructure, including the United States</td></tr>
+<tr><th scope="row">RevenueCat</th><td>Subscription status for Apple and Google Play purchases. It receives your account ID and purchase information.</td><td>United States</td></tr>
+<tr><th scope="row">Apple and Google</th><td>Sign in with Apple or Google, App Store and Google Play purchases and subscriptions, and Google Play Integrity on Android.</td><td>Worldwide</td></tr>
+<tr><th scope="row">Talsec (freeRASP)</th><td>Security checks in the iPhone and Android apps (section 2, App integrity). It receives the security state of the app and the device, anonymous app-installation and device IDs, and the IP address of each request, from which it works out an approximate location (country, region, city) and the network operator. It acts for us as a processor, and we never give it your name, email or account ID.</td><td>European Union; may include other countries</td></tr>
+<tr><th scope="row">YouTube API Services (Google)</th><td>Finding cooking videos for a recipe (see below). It receives only search words made from the dish name, a language and a region.</td><td>Google’s infrastructure, including the United States</td></tr>
+<tr><th scope="row">GitHub (Microsoft)</th><td>Stores our encrypted database backups (section 8). They are encrypted before upload and only we hold the key, so GitHub cannot read them.</td><td>United States</td></tr>
 </tbody></table></div>
-<p>These companies act on our behalf for the purposes above and have their own privacy policies. We share with them only what each service needs. This list can change; when it does, we will update this page and its effective date.</p>
+<p>These companies act on our behalf for the purposes above, under contracts that limit what they may do with the data. We share with each only what its service needs. This list can change; when it does, we will update this page and its effective date.</p>
 <h3 id="youtube">Recipe videos (YouTube API Services)</h3>
 <p>Some recipes show up to three cooking videos from YouTube and a link to a YouTube search for the dish. PrepMe uses <strong>YouTube API Services</strong> (the YouTube Data API) to find them. By using this feature you agree to be bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. Google handles the data YouTube receives under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 <ul>
-<li><strong>What is sent to YouTube:</strong> our server sends only search words made from the dish name (for example “Koshari recipe” or «طريقة عمل كشري»), the language and a region (Egypt or Saudi Arabia). It does not send your name, email, account ID, allergies, kitchen items or anything else about you.</li>
-<li><strong>What we store:</strong> the ID, title, channel name and thumbnail link of the videos found, per dish and language, not per user. We keep them for up to 30 days, then search again or delete them.</li>
-<li><strong>Safe search:</strong> searches use YouTube’s strict safe-search setting, and we hide videos whose title or channel names a food that is not halal or that conflicts with the choices made in the app.</li>
-<li><strong>Watching:</strong> videos do not play inside PrepMe. Tapping one opens it in the YouTube app or website, where the YouTube Terms of Service and Google’s privacy policy apply. Thumbnails are loaded from YouTube’s image servers, which, like any website, receive your device’s IP address.</li>
-<li><strong>Your YouTube account:</strong> PrepMe does not sign in to YouTube or Google for this feature and does not access your YouTube account or its data. You can see and remove the access of any app connected to your Google account in <a href="https://myaccount.google.com/permissions">Google’s security settings</a>.</li>
+<li><strong>What is sent to YouTube:</strong> only search words made from the dish name, a language and a region. Never your name, email, account ID, kitchen items or anything else about you.</li>
+<li><strong>What we store:</strong> the ID, title, channel name and thumbnail link of the videos found, per dish and language, not per user, for up to 30 days.</li>
+<li><strong>Watching:</strong> videos do not play inside PrepMe. Tapping one opens it in the YouTube app or website. Thumbnails are loaded from YouTube’s image servers, which, like any website, receive your device’s IP address.</li>
+<li><strong>Your YouTube account:</strong> PrepMe does not sign in to YouTube and does not access your YouTube account. You can review apps connected to your Google account in <a href="https://myaccount.google.com/permissions">Google’s security settings</a>.</li>
 </ul>
 
-<h2 id="no-sale">5. No ads, no tracking, no sale</h2>
-<p>PrepMe shows no ads and contains no advertising or cross-app tracking. We do not sell or rent your personal data and we do not share it for advertising. We may disclose data if the law requires it or to protect our rights and users’ safety.</p>
-<p>Third-party services keep some data under their own rules, for example Anthropic for the AI requests it receives (section 2), and Apple or Google Play for purchases. Deleting your PrepMe account does not delete data those companies hold under their own policies; ask them directly if you want that.</p>
+<h2 id="no-sale">7. No ads, no sale, no sharing for advertising</h2>
+<p>PrepMe shows no ads, does not use an advertising identifier, and contains no advertising or cross-app tracking. We tell Google that usage statistics may never be used for advertising or ad personalisation. We do not sell your personal data, and we do not share it for targeted (cross-context behavioural) advertising. We may disclose data if the law requires it, or to protect our rights and users’ safety.</p>
 
-<h2 id="retention">6. How long we keep data</h2>
+<h2 id="retention">8. How long we keep data</h2>
 <ul>
-<li><strong>Allergies and household members:</strong> on your phone only, until you change them or sign out. Our server and our AI provider do not keep them after a request.</li>
-<li><strong>Account data</strong> (profile including your country, AI consent record, kitchen items, the messages you send in Cook, follow-up requests, recipes, cooking history, scan results, devices, usage events, feedback you sent, subscription record): until you delete your account. Items you delete in the app are marked deleted and removed with your account.</li>
-<li><strong>Profile photo:</strong> until you remove it in Profile (it is deleted from our storage right away) or delete your account.</li>
-<li><strong>Scan photos:</strong> never kept. Deleted right after they are read, failed scans included; any leftover upload is deleted automatically within 1 hour.</li>
-<li><strong>AI requests at Anthropic:</strong> deleted by Anthropic within 30 days, except where it must keep them longer to enforce its usage policies.</li>
-<li><strong>AI call logs:</strong> technical details only, kept for cost and abuse monitoring. When you delete your account they are kept without any link to you.</li>
-<li><strong>AI server and its monitoring traces:</strong> our AI server keeps no user data. The traces in our own Langfuse are redacted technical details (steps, model, timings, token counts, errors) kept on our own server for monitoring.</li>
-<li><strong>Usage analytics:</strong> kept by Google Analytics for a limited period under our settings. They are not linked to your PrepMe account, so deleting the account does not remove them.</li>
-<li><strong>Crash reports:</strong> kept by Firebase for a limited period under its settings.</li>
-<li><strong>Recipe video results:</strong> video IDs, titles, channel names and thumbnail links from YouTube, stored per dish and language (not per user) for up to 30 days.</li>
-<li><strong>Billing records:</strong> kept by Apple or Google Play, and RevenueCat, under their policies and the law.</li>
-<li><strong>Backups:</strong> an encrypted copy of our database is made every day and kept for 30 days, then deleted. Only we hold the key. Data you delete stays in those copies until they expire.</li>
-<li><strong>Server logs:</strong> kept for a short period by Supabase and our AI server, then overwritten.</li>
+<li><strong>Account data</strong> (profile, preferences, country, age confirmation, AI consent record, kitchen items, chats and Cook messages, recipes, cooking history, scan results, household dislikes, devices, in-app events, reports and feedback, subscription record): until you delete it or your account. Kitchen items you delete are removed within 30 days.</li>
+<li><strong>Profile photo (iPhone):</strong> on your phone only, until you remove it or delete the app.</li>
+<li><strong>Scan photos:</strong> deleted when the scan finishes; leftovers within about an hour.</li>
+<li><strong>AI requests at Anthropic:</strong> under Anthropic’s commercial terms (section 4).</li>
+<li><strong>AI call logs:</strong> technical details only. The link to your account is removed after 35 days, and the logs are deleted after 12 months.</li>
+<li><strong>Monitoring traces:</strong> redacted technical details on our own server, kept only as long as needed for monitoring.</li>
+<li><strong>Usage analytics and crash reports:</strong> kept by Google for a limited period under our Firebase settings. They are not linked to your PrepMe account, so deleting the account does not remove them. If you decline, crash reports still waiting on your phone are deleted unsent.</li>
+<li><strong>Install ID and free-use counters:</strong> after you delete your account, a random ID for the app installation is kept with its free-use counts (3 months) and welcome-period record (12 months), without any link to you, so that a new account on the same phone does not get a new free allowance.</li>
+<li><strong>Recipe video results:</strong> stored per dish and language, not per user, for up to 30 days.</li>
+<li><strong>Billing records:</strong> kept by Apple, Google Play and RevenueCat under their policies and the law.</li>
+<li><strong>Backups:</strong> encrypted copies of our database, kept for up to about 2 months and then deleted. Only we hold the key. Data you delete stays in those copies until they expire.</li>
+<li><strong>Server logs:</strong> kept for a short period, then overwritten.</li>
 </ul>
 
-<h2 id="control">7. Your choices</h2>
+<h2 id="control">9. Your choices</h2>
 <h3>Delete your account</h3>
-<p>In the app, open <strong>Profile → Privacy &amp; receipt photos → Delete my account</strong>. This permanently deletes your account and the data we hold for it: profile and preferences, profile photo, AI consent record, kitchen items, your Cook messages, follow-up requests and recipes, cooking history, scan results, devices, usage events and our subscription record. Your allergies and household members are not on our servers; they leave with the app's data on your phone.</p>
-<p>You can also ask for deletion without the app at <a href="../delete-account/">https://prepme-app.com/delete-account/</a>.</p>
-<p>If you signed in with Apple, the app asks you to confirm with Apple first, and we then ask Apple to revoke the sign-in link between PrepMe and your Apple ID. If you cancel that confirmation your account is kept; if Apple cannot be reached the account is still deleted, only without the revocation.</p>
-<p><strong>It does not cancel your subscription.</strong> Subscriptions continue to bill until you cancel them with Apple or Google Play (<a href="../support/#cancel">how</a>). The app tells you this and offers a Manage subscription button before you confirm the deletion.</p>
-<p>Deleting your account also does not remove data held by Apple, RevenueCat, Google or Anthropic under their own policies, analytics data or crash reports until Google expires them.</p>
+<p>In the app, open <strong>Profile → Privacy &amp; receipt photos → Delete my account</strong>. This permanently deletes your account and the data we hold for it (section 8), except technical logs that are no longer linked to you and backups until they expire. You can also ask without the app at <a href="../delete-account/">prepme-app.com/delete-account</a>.</p>
+<p>If you signed in with Apple, the app asks you to confirm with Apple, and we then ask Apple to revoke the link between PrepMe and your Apple ID.</p>
+<p><strong>Deleting your account does not cancel your subscription.</strong> Cancel it with Apple or Google Play (<a href="../support/#cancel">how</a>). It also does not remove data that Apple, Google, RevenueCat or Anthropic hold under their own policies; you can ask us to request deletion of your RevenueCat record.</p>
 <h3>Export your data</h3>
-<p>In the app, open <strong>Profile → Privacy &amp; receipt photos</strong> and choose the export option to save the data we hold about you as a file (JSON): your account details, preferences, AI consent record, kitchen items, follow-up requests, recipes, cooking and scan history, usage counts, devices and subscription record. Scan photos are not included because they are never kept. Your allergies and household members are not in the file because we do not hold them; you can see them in Profile.</p>
+<p>In the app, open <strong>Profile → Privacy &amp; receipt photos</strong> and choose the export option to save the data we hold about you as a file (JSON). Scan photos are not included because they are not kept. Ask us at <a href="mailto:privacy@prepme-app.com">privacy@prepme-app.com</a> for anything not in the file.</p>
+<h3 id="analytics">Usage statistics and crash reports</h3>
+<p>Usage statistics (section 2: usage analytics and in-app events) and crash reports help us see which parts of PrepMe work and fix crashes. Whether they are sent depends on your country and your choice:</p>
+<ul>
+<li><strong>United States:</strong> on by default. You can turn them off.</li>
+<li><strong>Any other country, including Canada, or when we cannot tell your country:</strong> off. After you sign in, the app asks you to <strong>Accept</strong> or <strong>Decline</strong> before you continue. Until you choose, nothing is sent: events wait on your phone. If you accept, they are sent. If you decline, they are dropped, and crash reports still on the phone are deleted unsent.</li>
+<li><strong>Everywhere:</strong> you can change your choice at any time in <strong>Profile → Privacy &amp; receipt photos → Share usage statistics and crash reports</strong>. Turning it off stops collection from then on; it does not affect what was sent before.</li>
+</ul>
+<p>We use the country saved with your account. If your account has none yet, we use the country of your phone’s SIM card or network. Your choice is kept on this phone only. Signing out clears it, so you may be asked again the next time you sign in.</p>
+
+<h3 id="cookies">Cookies and similar technologies</h3>
+<p><strong>This website</strong> sets no cookies, uses no analytics and loads nothing from other companies. Like any web host, GitHub Pages, which serves it, receives your IP address to deliver the pages.</p>
+<p><strong>The app</strong> uses no cookies, but it stores some data and identifiers on your phone:</p>
+<ul>
+<li><strong>Needed for the app to work:</strong> your sign-in session, your settings and choices, a copy of your data for offline use, a random device ID for the free allowance and abuse prevention (section 2), app integrity checks (section 6), and the installation ID that Firebase uses to deliver app switches and the notifications you allow.</li>
+<li><strong>Only with your choice above:</strong> the Google Analytics for Firebase app-instance ID and the Crashlytics data stored before a crash report is sent. Google’s consent settings in the app start as “denied” for analytics storage, and are granted only when usage statistics are allowed. Advertising storage, advertising user data and ad personalisation are always denied.</li>
+</ul>
+
+<h3>Notifications, microphone and photos</h3>
+<p>You can turn notifications, news and offers, and expiry reminders off in the app or in your phone’s settings, and remove microphone or camera permission in your phone’s settings at any time.</p>
 <h3>Signing out</h3>
-<p>Signing out removes the copy of your kitchen, recipes, follow-ups and consent that the app keeps on that phone, and your allergies and household members, so the next person who signs in sees none of it. Your account data comes back when you sign in again; your allergies are not in your account, so the app asks for them again before the first recipe.</p>
-<h3>Other requests</h3>
-<p>To correct data, ask a question, or exercise any of the rights in section 10, write to <a href="mailto:prepme.business@gmail.com">prepme.business@gmail.com</a>. We will answer within a reasonable time and may need to confirm that the request comes from you.</p>
+<p>Signing out removes the copy of your data that the app keeps on that phone, including your usage-statistics choice. Your account data comes back when you sign in again.</p>
 
-<h2 id="controller">8. Who is responsible for your data</h2>
-<p>PrepMe is published by two individuals working together under the name PrepMe; it is not a company. They decide how and why your data is used and are responsible for it (in data-protection terms, the “controller”). For any privacy question or request, including the rights in section 10, write to them directly at <a href="mailto:prepme.business@gmail.com">prepme.business@gmail.com</a>.</p>
-
-<h2 id="bases">9. Why we may use your data (legal bases)</h2>
-<p>We use your data only where we have a legal basis to do so:</p>
+<h2 id="bases">10. Legal bases (EU and UK)</h2>
+<p>If you are in the European Economic Area or the United Kingdom, we use your data only where the GDPR or the UK GDPR allows it:</p>
 <div class="table-wrap"><table>
 <thead><tr><th>Legal basis</th><th>What we use your data for</th></tr></thead>
 <tbody>
-<tr><th scope="row">Your consent</th><td>Sending your data to our AI provider to write recipes and handle follow-ups (section 2), and reading receipt and grocery photos (section 3), after you agree on the in-app AI consent screen. Push notifications, the microphone and the optional profile photo also rely on your choice to allow or add them.</td></tr>
-<tr><th scope="row">Contract</th><td>Your account and sign-in, syncing your kitchen and recipes, Free and Pro limits, your subscription, support, and the export and deletion tools: what is needed to provide the app you signed up for under the <a href="../terms/">Terms of Use</a>.</td></tr>
-<tr><th scope="row">Legitimate interests</th><td>Running a secure, working service and improving it: keeping the app and accounts secure, preventing abuse (for example giving the free allowance once per phone), crash reports, server logs, encrypted backups and AI cost logs, and the usage events, usage analytics and feedback we use to improve PrepMe.</td></tr>
-<tr><th scope="row">Legal obligation</th><td>Keeping records, answering lawful requests from authorities, reporting data breaches and handling rights requests, where the law requires it.</td></tr>
+<tr><th scope="row">Contract</th><td>Your account and sign-in, your kitchen, chats and recipes, the “may contain” list and calorie estimates, syncing, Free and Pro limits, your subscription, support, and the export and deletion tools.</td></tr>
+<tr><th scope="row">Consent</th><td>Sending your requests and photos to our AI provider in the United States (sections 4 and 5); <strong>usage statistics, in-app events and crash reports</strong>, which in the EEA and the UK are sent only after you tap Accept (section 9); push notifications; and the microphone. You can withdraw consent at any time; this does not affect what was done before.</td></tr>
+<tr><th scope="row">Legitimate interests</th><td>Keeping the service secure and working: preventing abuse (for example the free allowance once per phone, and app integrity checks), server and AI call logs, monitoring traces, backups, and the feedback you send us. Outside the EEA and the UK, also the usage statistics and crash reports described in section 9. You can object (section 11).</td></tr>
+<tr><th scope="row">Legal obligation</th><td>Keeping records, answering lawful requests from authorities, handling rights requests and reporting data breaches.</td></tr>
 </tbody></table></div>
-<p>Where we rely on consent, you can withdraw it at any time (section 10); this does not affect what was done before you withdrew it. Where we rely on legitimate interests, you can object (section 10), and we will stop unless we have a strong reason to continue, such as security, or need the data for legal claims.</p>
 
-<h2 id="rights">10. Your rights</h2>
-<p>Depending on where you live, the law gives you some or all of these rights. We handle these requests from every user, wherever they live:</p>
+<h2 id="rights">11. Your rights</h2>
+<p>We handle these requests from every user, wherever you live:</p>
 <ul>
-<li><strong>Access:</strong> ask what data we hold about you and get a copy.</li>
-<li><strong>Correction:</strong> have data that is wrong or incomplete fixed. You can change most of it yourself in the app.</li>
-<li><strong>Deletion:</strong> delete your account and its data (section 7).</li>
-<li><strong>Export (portability):</strong> get your data in a machine-readable file (JSON) (section 7).</li>
-<li><strong>Withdraw consent:</strong> for uses based on consent (section 9), at any time.</li>
-<li><strong>Object:</strong> to uses based on our legitimate interests (section 9).</li>
-<li><strong>Complain:</strong> to the data-protection authority in your country. In Egypt this is the <strong>Personal Data Protection Center</strong> (PDPC). We would be glad to try to solve the problem with you first.</li>
+<li><strong>Access</strong> your data and get a copy, and <strong>export</strong> it in a machine-readable file (section 9).</li>
+<li><strong>Correct</strong> data that is wrong. You can change most of it yourself in the app.</li>
+<li><strong>Delete</strong> your account and its data (section 9).</li>
+<li><strong>Withdraw consent</strong> for uses based on consent, at any time.</li>
+<li><strong>Object</strong> to uses based on our legitimate interests, and ask us to <strong>restrict</strong> use of your data while a request is being handled.</li>
 </ul>
-<p><strong>How to use them:</strong> in the app, under <strong>Profile → Privacy &amp; receipt photos</strong> (export and delete) and in Profile (edit your details), or by email to <a href="mailto:prepme.business@gmail.com">prepme.business@gmail.com</a>, preferably from the email address of your PrepMe account. We will answer within a reasonable time and may need to confirm that the request comes from you.</p>
+<p><strong>EU and UK:</strong> you also have the right to complain to a data-protection authority, in particular in the country where you live or work: in the EU, your national authority (listed by the <a href="https://edpb.europa.eu/about-edpb/about-edpb/members_en">European Data Protection Board</a>); in the UK, the <a href="https://ico.org.uk/make-a-complaint/">Information Commissioner’s Office</a>. In Canada, see section 16. Elsewhere, you can complain to your local data-protection authority. We do not make decisions about you based solely on automated processing that have legal or similarly significant effects.</p>
+<p><strong>United States:</strong> depending on your state, you have the right to know, access, correct, delete and get a copy of your personal data, to opt out of sale, targeted advertising and profiling (we do none of these), and to appeal our decision. Washington and Nevada residents also have rights over consumer health data. See the <a href="../consumer-health-data/">US State Privacy and Consumer Health Data Notice</a>.</p>
+<p><strong>How to use them:</strong> in the app (export, delete, edit), or by email to <a href="mailto:privacy@prepme-app.com">privacy@prepme-app.com</a>, preferably from your account’s email address. We answer within one month (EU and UK) or 45 days (US), and may extend that where the law allows, telling you why. We may need to confirm the request comes from you. We will not treat you differently for using your rights.</p>
 
-<h2 id="transfers">11. International transfers</h2>
-<p>Our main database is in the EU (Ireland). Our own AI server is hosted by Hostinger in Germany (EU). Anthropic and some other processors listed above handle data in other countries, including the United States, which can have different data-protection rules from your country. The app’s AI consent screen asks for your agreement to these transfers before your first AI or scan request.</p>
+<h2 id="transfers">12. International transfers</h2>
+<p>Our database is in the EU (Ireland) and our own AI server is in Germany (EU). Anthropic, RevenueCat, Google and GitHub process some data in the United States, and Talsec may process security reports outside the EU. Where data from the EU or the UK goes to a country without an adequacy decision, we rely on the safeguards the law provides, such as the European Commission’s standard contractual clauses (with the UK addendum) in our providers’ data-processing terms, or the EU–US Data Privacy Framework where the provider is certified. The AI consent screen also tells you, before your first AI or scan request, that your request goes to Anthropic in the United States. You can ask us for more information about these safeguards. For Canada, see section 16.</p>
 
-<h2 id="security">12. Security</h2>
-<p>Connections use encryption (HTTPS). Each account’s data is separated by access rules so that you can read only your own data, and scan photos are in private storage. No system is perfectly secure, so please do not store anything highly sensitive in the app.</p>
-<p>If a data breach is likely to put users at risk, we will notify the relevant data-protection authority within 72 hours of becoming aware of it, where the law requires it, and the affected users without undue delay after that.</p>
+<h2 id="security">13. Security</h2>
+<p>Connections use encryption (HTTPS). Each account’s data is separated by access rules so that only you can read it, scan photos are in private storage, and backups are encrypted. No system is perfectly secure, so please do not store anything highly sensitive in the app. To report a security problem, write to <a href="mailto:security@prepme-app.com">security@prepme-app.com</a>.</p>
+<p>If a data breach is likely to put you at risk, we will notify the relevant authorities and the affected users as the law requires, including within 72 hours to the authority where the GDPR or the UK GDPR applies.</p>
 
-<h2 id="children">13. Children</h2>
-<p>PrepMe is for people aged 18 and over. It is not directed to anyone under 18 and we do not knowingly collect their data. If you believe someone under 18 has given us data, write to <a href="mailto:prepme.business@gmail.com">prepme.business@gmail.com</a> and we will delete it.</p>
+<h2 id="children">14. Children</h2>
+<p>PrepMe is for people aged 18 and over; the app asks you to confirm your age. It is not directed to anyone under 18 and we do not knowingly collect their data. If you believe someone under 18 has given us data, write to <a href="mailto:privacy@prepme-app.com">privacy@prepme-app.com</a> and we will delete it.</p>
 
-<h2 id="changes">14. Changes to this policy</h2>
-<p>We may update this policy. Before a material change takes effect, we will tell you in the app and, where your consent is needed, ask for it again. We will also update the effective date above. Smaller changes, such as clearer wording, apply once they are published here with a new effective date.</p>
+<h2 id="changes">15. Changes to this policy</h2>
+<p>We may update this policy. Before a material change takes effect, we will tell you in the app and, where your consent is needed, ask for it again. We will also update the effective date above.</p>
 
-<h2 id="contact">15. Contact</h2>
-<p>Allergies and other health-related information, and the rights of people in Washington, Nevada, California and other US states, are covered in the <a href="../consumer-health-data/">Consumer Health Data Privacy Policy</a>.</p>
-<p>PrepMe<br>Email: <a href="mailto:prepme.business@gmail.com">prepme.business@gmail.com</a></p>
+<h2 id="canada">16. Canada and Québec</h2>
+<p>This section applies if you live in Canada. It adds to the rest of this policy, in particular for the <em>Personal Information Protection and Electronic Documents Act</em> (PIPEDA) and, for residents of Québec, the <em>Act respecting the protection of personal information in the private sector</em> as amended by Law 25. A French version of this policy is <a href="../fr/privacy/" hreflang="fr-CA">here</a>.</p>
+
+<h3 id="canada-where">Where your information is processed</h3>
+<p>PrepMe has no office or server in Canada. Your personal information is processed outside Canada, and for residents of Québec outside Québec:</p>
+<ul>
+<li><strong>Ireland (EU):</strong> the database and file storage (Supabase).</li>
+<li><strong>Germany (EU):</strong> our AI server and monitoring (Hostinger).</li>
+<li><strong>United States:</strong> Anthropic (AI requests and scan photos), Google Firebase (usage statistics, crash reports, notifications, app switches), RevenueCat (subscription status) and GitHub (encrypted backups).</li>
+</ul>
+<p>Information held or processed in those countries is subject to their laws and can be accessed by their courts, law-enforcement and national-security authorities under those laws. Our providers act for us under contracts that limit what they may do with the data (section 6). For residents of Québec, we carry out a privacy impact assessment before we communicate personal information outside Québec, and we do so only where the information would receive adequate protection, including in light of generally recognised principles of personal-information protection.</p>
+
+<h3 id="canada-consent">Consent and how to withdraw it</h3>
+<ul>
+<li><strong>AI and scans:</strong> we ask for your express consent on the AI consent screen before any AI or scan request. You can withdraw it at any time by deleting your account in the app, or by writing to <a href="mailto:privacy@prepme-app.com">privacy@prepme-app.com</a>. Without it the AI and scan features cannot be used; the rest of the app still works.</li>
+<li><strong>Usage statistics and crash reports (tracking technologies):</strong> in Canada they are <strong>off by default</strong>: nothing is sent until you tap <strong>Accept</strong> on the screen shown after you sign in. You can change your mind at any time in <strong>Profile → Privacy &amp; receipt photos → Share usage statistics and crash reports</strong>. We cannot tell which province you are in, so this rule applies across Canada.</li>
+<li><strong>Notifications, microphone, photos:</strong> controlled by your phone’s permissions, which you can remove at any time.</li>
+</ul>
+<p>Withdrawing consent does not affect what was done before you withdrew it.</p>
+
+<h3 id="canada-rights">Your rights</h3>
+<p>You can ask for access to your personal information, for its correction or deletion and, if you live in Québec, to have it handed to you in a structured, commonly used technological format, and you can withdraw your consent (section 11). We answer within 30 days. If we refuse, we give the reason in writing and tell you what recourse you have.</p>
+
+<h3 id="canada-officer">Person in charge of personal information</h3>
+<p>Title: [title of the person in charge of personal information: to be filled in before publishing]<br>
+How to reach them: [e-mail or postal address of that person: to be filled in before publishing]</p>
+
+<h3 id="canada-incidents">Confidentiality incidents</h3>
+<p>We keep a register of confidentiality incidents. If an incident presents a risk of serious injury, we notify the Office of the Privacy Commissioner of Canada or, for residents of Québec, the Commission d’accès à l’information du Québec, and the people concerned, and we take steps to reduce the risk of harm.</p>
+
+<h3 id="canada-complaints">Complaints</h3>
+<p>We would like to solve the problem with you first: write to us. You can also complain to the <a href="https://www.priv.gc.ca/en/">Office of the Privacy Commissioner of Canada</a> or, if you live in Québec, to the <a href="https://www.cai.gouv.qc.ca/english/">Commission d’accès à l’information du Québec</a>.</p>
+
+<h2 id="contact">17. Contact</h2>
+<p>PrepMe<br>Privacy: <a href="mailto:privacy@prepme-app.com">privacy@prepme-app.com</a><br>Support: <a href="mailto:support@prepme-app.com">support@prepme-app.com</a><br>Security: <a href="mailto:security@prepme-app.com">security@prepme-app.com</a></p>
 </main>
 <footer class="site-footer">
 <div class="wrap">
 <p>© PrepMe. All rights reserved.</p>
 <p>PrepMe shows no ads and does not sell your data.</p>
-<p><a href="./" aria-current="page">Privacy Policy</a> · <a href="../terms/">Terms of Use</a> · <a href="../support/">Support</a> · <a href="../ar/privacy/" hreflang="ar" lang="ar">العربية</a></p>
+<p><a href="./" aria-current="page">Privacy Policy</a> · <a href="../terms/">Terms of Use</a> · <a href="../consumer-health-data/">US State Privacy</a> · <a href="../support/">Support</a> · <a href="../fr/privacy/" hreflang="fr-CA" lang="fr-CA">Français (Canada)</a> · <a href="../ar/privacy/" hreflang="ar" lang="ar">العربية</a></p>
 </div>
 </footer>
 </body>
