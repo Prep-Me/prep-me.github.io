@@ -2,11 +2,13 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests; script-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#080a11">
-<title>PrepMe Consumer Health Data Privacy Policy</title>
-<meta name="description" content="How PrepMe handles allergy and other health-related information, and the privacy rights of people in Washington, Nevada, California and other US states.">
+<title>PrepMe US State Privacy and Consumer Health Data Notice</title>
+<meta name="description" content="Privacy rights of US residents under state laws, and how PrepMe treats consumer health data. PrepMe does not collect allergy data.">
 <link rel="canonical" href="https://prepme-app.com/consumer-health-data/">
 <link rel="alternate" hreflang="en" href="https://prepme-app.com/consumer-health-data/">
 <link rel="alternate" hreflang="ar" href="https://prepme-app.com/ar/consumer-health-data/">
@@ -28,72 +30,78 @@
 </div>
 </header>
 <main id="main" class="wrap">
-<h1>Consumer Health Data Privacy Policy</h1>
-<p class="meta">Effective date: 27 November 2026</p>
+<h1>US State Privacy and Consumer Health Data Notice</h1>
+<p class="meta">Effective date: 7 December 2026</p>
 
-<p class="lead">This notice explains how PrepMe handles the allergy and other health-related information you give the app, and the privacy rights you have as a resident of Washington, Nevada, California or another US state with a privacy law. It adds to our <a href="../privacy/">Privacy Policy</a>; where the two differ for this information, this notice applies. Contact: <a href="mailto:prepme.business@gmail.com">prepme.business@gmail.com</a>.</p>
+<p class="lead">This notice is for people who live in the United States. It explains the rights you have under US state privacy laws, such as those of California, Colorado, Connecticut, Virginia and Texas, and how PrepMe treats information that Washington’s My Health My Data Act, Nevada’s consumer health data law and similar laws call “consumer health data”. It adds to our <a href="../privacy/">Privacy Policy</a>; where the two differ for US residents, this notice applies. Contact: <a href="mailto:privacy@prepme-app.com">privacy@prepme-app.com</a>.</p>
 
 <div class="note">
 <h2>The short version</h2>
 <ul>
-<li>PrepMe uses your allergies and foods to avoid for one purpose: to keep recipe ideas safe for you and your household.</li>
-<li>In current versions of the app your allergy list is kept only on your phone. It is not sent to our servers or to our AI provider.</li>
-<li>We do not sell this information, do not share it for advertising, and do not collect it from health apps, sensors, prescriptions or your location.</li>
-<li>You can delete it, export it, or withdraw your consent at any time (section 5).</li>
+<li><strong>PrepMe does not collect allergy data</strong> or any other health information on purpose. The app does not ask for allergies, medical conditions or medical history.</li>
+<li>Each recipe shows a “may contain” allergen list and a calorie estimate. They are worked out from the recipe, not from anything about you, and are a guide only.</li>
+<li>A few things you choose could still be read as health-related, such as the “eat healthier” goal or a “diabetic-friendly” option (section 1). We use them only to give you the recipes you ask for.</li>
+<li>We do not sell personal data or consumer health data, do not share it for targeted advertising, show no ads, and do not use geofencing.</li>
+<li>You can see, export, correct and delete your data, and withdraw consent, at any time (section 4).</li>
 </ul>
 </div>
 
-<h2 id="what">1. What health-related information we handle</h2>
+<h2 id="health">1. Consumer health data</h2>
+<p>We do not ask for, and do not want, information about your health. The app has no place to enter allergies, intolerances, conditions, medications or symptoms, and it does not read data from health apps, wearables or your location. Earlier versions of the app could keep an allergy list and household members’ allergies, on the phone and for some accounts on our servers. The copies on our servers have been deleted, and the current version deletes any copy on the phone when it opens and when you sign out (details in the <a href="../privacy/#not-collected">Privacy Policy</a>).</p>
+<p>Some information you choose to give us could still be treated as consumer health data under some state laws, because it could suggest something about your health:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Information</th><th>Where it comes from</th><th>Why we use it</th><th>Who handles it for us</th></tr></thead>
+<tbody>
+<tr><th scope="row">Goals you pick in setup</th><td>You, for example “eat healthier” or “waste less”</td><td>Tune the app’s suggestions</td><td>Supabase (our database)</td></tr>
+<tr><th scope="row">Diet options in Cook</th><td>You, for a request, for example “vegetarian” or “diabetic-friendly”</td><td>Write recipes that match the request</td><td>Supabase; our AI server (Hostinger); Anthropic</td></tr>
+<tr><th scope="row">What you write</th><td>You, in Cook messages, feedback or recipe reports, if you mention your health</td><td>Answer that request, or read your feedback</td><td>Supabase; for Cook messages, also our AI server and Anthropic</td></tr>
+<tr><th scope="row">Household dislikes</th><td>You, if you list ingredients your household avoids</td><td>Leave those ingredients out of recipe ideas</td><td>Supabase; our AI server and Anthropic, as food names</td></tr>
+</tbody></table></div>
+<p>We use this information only to provide the features you ask for. We do not use it for advertising, profiling, pricing or any other purpose, do not try to work out whether you have a health condition, and do not combine it with data from other sources. We do not sell it and do not share it with anyone for their own use. The only companies that handle it are the service providers named in the Privacy Policy, acting for us under contract. We have no affiliates.</p>
+<p><strong>Consent:</strong> we collect this information only when you choose to give it, to provide the service you request. The app also asks for your agreement on its AI consent screen before anything is sent to our AI provider, and asks again if this use changes. We do not use geofencing around any place that provides health care.</p>
+
+<h2 id="categories">2. Personal information we collect</h2>
+<p>In the last 12 months, and going forward, we collect these categories of personal information, all directly from you or your phone (details in the Privacy Policy, section 2):</p>
 <ul>
-<li><strong>Allergies and intolerances</strong> of yours and of the household members you add, chosen from the app’s list or typed as food names. Household members are never named to the AI.</li>
-<li><strong>Foods you would rather avoid</strong> and dietary preferences (for example halal), which the app treats as tastes and rules for recipes.</li>
-<li><strong>Goals you pick</strong> in setup, for example “eat healthier”. It is saved with your account preferences on our servers and is used only to tune the app’s suggestions.</li>
+<li><strong>Identifiers:</strong> name, email address, account ID, device ID, push token, installation IDs.</li>
+<li><strong>Customer records and commercial information:</strong> your subscription status and history (not card details).</li>
+<li><strong>Internet or app activity:</strong> how you use the app, in-app events, crash reports. In the US these are on by default, and you can turn them off in the app (<a href="../privacy/#analytics">how</a>).</li>
+<li><strong>General location:</strong> a two-letter country code only. We do not collect precise geolocation.</li>
+<li><strong>Your content:</strong> kitchen items, chats, recipes, scan results, feedback and reports.</li>
+<li><strong>Sensitive information:</strong> only the possible consumer health data in section 1, used only to provide the service you ask for.</li>
 </ul>
-<p>We do not collect medical records, prescriptions, diagnoses, biometric data or precise location, and we do not try to work out whether you have a health condition.</p>
+<p>We use these categories for the purposes in the Privacy Policy (sections 2 to 5), disclose them only to the service providers listed there (section 6), and keep them for the periods in section 8.</p>
 
-<h2 id="why">2. Why we use it</h2>
-<p>Only to provide the service you asked for: leaving unsafe foods out of the recipes PrepMe suggests. The app checks every suggested recipe against your allergy list on your phone before it is shown, and hides a recipe that contains something on the list. We do not use this information for advertising, profiling, pricing, or any other purpose.</p>
+<h2 id="no-sale">3. No sale, no targeted advertising, no profiling</h2>
+<p>In the last 12 months PrepMe has not sold personal information or consumer health data, has not shared it for cross-context behavioural or targeted advertising, and has not used it for profiling that produces legal or similarly significant effects. The app shows no ads and uses no advertising identifier. Because we do none of these things, there is nothing to opt out of, and we treat a Global Privacy Control signal as the same choice. This website uses no cookies or trackers.</p>
 
-<h2 id="where">3. Where it is kept and who can see it</h2>
-<ul>
-<li><strong>On your phone.</strong> In current versions your allergy list and your household’s lists are kept in the phone’s protected storage, are not part of our server database, and are removed from the phone when you sign out or delete your account. Accounts created before this change had a copy on our servers; the app deletes that copy when it moves the list onto your phone.</li>
-<li><strong>Our AI provider.</strong> The recipe request the app sends tells the server only that the allergy check is done on your phone; it does not contain your list. If you type an allergy yourself in Cook (for example “no peanuts”), those words are part of your request and go to our AI provider, Anthropic, in the United States, under the AI consent screen you agree to before first use. Under its commercial terms Anthropic does not train on this data and deletes it within 30 days, except where it must keep it longer to enforce its usage policies.</li>
-<li><strong>Our servers.</strong> Our database is in the European Union (Ireland) and holds your account. It holds your preferences, but not your allergy list once that has moved to your phone.</li>
-</ul>
-<p>We do not sell consumer health data and do not share it with anyone for their own use. The only companies that handle it for us are the service providers named in the <a href="../privacy/#processors">Privacy Policy</a>, and only as described above.</p>
-
-<h2 id="consent">4. Consent</h2>
-<p>The app asks for your agreement on its AI consent screen before your first AI or scan request, and asks again when this use changes. It sends nothing to the AI provider until you agree. We do not use geofencing around any place that provides health care.</p>
-
-<h2 id="rights">5. Your rights</h2>
+<h2 id="rights">4. Your rights</h2>
 <p>Whatever state you live in, you can:</p>
 <ul>
-<li><strong>Know</strong> what we hold about you and get a copy: in the app, <strong>Profile → Privacy &amp; receipt photos</strong>, export option.</li>
-<li><strong>Delete</strong> it: in the app, <strong>Profile → Privacy &amp; receipt photos → Delete my account</strong>, or at <a href="../delete-account/">prepme-app.com/delete-account</a>. You can also remove allergies one by one in Profile.</li>
-<li><strong>Correct</strong> it: edit your profile and household in the app.</li>
-<li><strong>Withdraw your consent</strong> to this collection and use at any time, by deleting your account or by writing to us. Without it the AI and scan features cannot be used.</li>
-<li><strong>Ask us</strong> which companies handle it for us (the list is in the Privacy Policy).</li>
+<li><strong>Know and access:</strong> confirm whether we hold your personal data or consumer health data, get a copy, and get the list of companies that handle it for us. In the app: Profile → Privacy &amp; receipt photos, export option.</li>
+<li><strong>Delete:</strong> in the app, Profile → Privacy &amp; receipt photos → Delete my account, or at <a href="../delete-account/">prepme-app.com/delete-account</a>. Copies our service providers hold for us expire on the schedule in the Privacy Policy (section 8).</li>
+<li><strong>Correct:</strong> edit your profile in the app, or ask us.</li>
+<li><strong>Withdraw consent</strong> to collecting or using consumer health data at any time, by removing it in the app, deleting your account or writing to us.</li>
+<li><strong>Opt out</strong> of sale, targeted advertising and profiling. We do none of these (section 3).</li>
+<li><strong>Not be discriminated against</strong> for using any of these rights.</li>
 </ul>
-<p>Write to <a href="mailto:prepme.business@gmail.com">prepme.business@gmail.com</a> to use any right. We answer within 45 days, and may extend that once by another 45 days if we tell you why. We may need to confirm the request is from you. If we decline a request you can appeal by replying to our message within 60 days; if you are still not satisfied you can contact your state attorney general. Another person can send a request for you if you authorise them in writing.</p>
+<p><strong>How to send a request:</strong> write to <a href="mailto:privacy@prepme-app.com">privacy@prepme-app.com</a>, preferably from your account’s email address. We may need to confirm that the request comes from you. Someone you authorise in writing can send a request for you. We answer within 45 days, and may extend that once by another 45 days if we tell you why.</p>
+<p><strong>Appeal:</strong> if we decline your request, reply to our answer within 60 days to appeal. We will answer the appeal within the time your state’s law allows (60 days or less). If you are not satisfied, you can contact your state attorney general, for example the <a href="https://www.atg.wa.gov/file-complaint">Washington Attorney General</a>.</p>
 
-<h2 id="choices">6. Your privacy choices (California and other US states)</h2>
-<p>In the last 12 months PrepMe has not sold personal information and has not shared it for cross-context behavioural advertising. The app shows no ads. Because we do not sell or share personal information, and use sensitive information only to provide the service you ask for, there is nothing to opt out of or to limit. This website uses no cookies or trackers.</p>
-<p>The categories of personal information we collect, why, and who handles them are in the <a href="../privacy/">Privacy Policy</a> (sections 1 to 6). We do not discriminate against you for using any of these rights.</p>
-
-<h2 id="children">7. Children</h2>
+<h2 id="children">5. Children</h2>
 <p>PrepMe is for people aged 18 and over and does not knowingly collect information from anyone under 18.</p>
 
-<h2 id="changes">8. Changes</h2>
-<p>If this notice changes in a way that affects your health information, we will tell you in the app before the change takes effect and, where the law requires it, ask for your consent again. We will update the effective date above.</p>
+<h2 id="changes">6. Changes</h2>
+<p>If this notice changes in a way that affects consumer health data, we will tell you in the app before the change takes effect and, where the law requires it, ask for your consent again. We will update the effective date above.</p>
 
-<h2 id="contact">9. Contact</h2>
-<p>PrepMe<br>Email: <a href="mailto:prepme.business@gmail.com">prepme.business@gmail.com</a></p>
+<h2 id="contact">7. Contact</h2>
+<p>PrepMe<br>Privacy: <a href="mailto:privacy@prepme-app.com">privacy@prepme-app.com</a><br>Support: <a href="mailto:support@prepme-app.com">support@prepme-app.com</a></p>
 </main>
 <footer class="site-footer">
 <div class="wrap">
 <p>© PrepMe. All rights reserved.</p>
 <p>PrepMe shows no ads and does not sell your data.</p>
-<p><a href="../privacy/">Privacy Policy</a> · <a href="./" aria-current="page">Consumer Health Data</a> · <a href="../terms/">Terms of Use</a> · <a href="../support/">Support</a> · <a href="../ar/consumer-health-data/" hreflang="ar" lang="ar">العربية</a></p>
+<p><a href="../privacy/">Privacy Policy</a> · <a href="./" aria-current="page">US State Privacy</a> · <a href="../terms/">Terms of Use</a> · <a href="../support/">Support</a> · <a href="../ar/consumer-health-data/" hreflang="ar" lang="ar">العربية</a></p>
 </div>
 </footer>
 </body>
