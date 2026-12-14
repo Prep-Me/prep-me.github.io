@@ -72,4 +72,46 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://prepme-app.com/privacy/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://prepme-app.com/ar/privacy/"/>
   </url>
+  <url>
+    <loc>https://prepme-app.com/ja/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://prepme-app.com/ja/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://prepme-app.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://prepme-app.com/ar/privacy/"/>
+  </url>
+  <url>
+    <loc>https://prepme-app.com/ja/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://prepme-app.com/ja/terms/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://prepme-app.com/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://prepme-app.com/ar/terms/"/>
+  </url>
+  <url>
+    <loc>https://prepme-app.com/pt-br/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://prepme-app.com/pt-br/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://prepme-app.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://prepme-app.com/ar/privacy/"/>
+  </url>
+  <url>
+    <loc>https://prepme-app.com/pt-br/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://prepme-app.com/pt-br/terms/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://prepme-app.com/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://prepme-app.com/ar/terms/"/>
+  </url>
+  <url>
+    <loc>https://prepme-app.com/es-mx/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://prepme-app.com/es-mx/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://prepme-app.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://prepme-app.com/ar/privacy/"/>
+  </url>
+  <url>
+    <loc>https://prepme-app.com/es-mx/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://prepme-app.com/es-mx/terms/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://prepme-app.com/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://prepme-app.com/ar/terms/"/>
+  </url>
+  <url>
+    <loc>https://prepme-app.com/ms/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="ms-MY" href="https://prepme-app.com/ms/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://prepme-app.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://prepme-app.com/ar/privacy/"/>
+  </url>
 </urlset>
